@@ -16,6 +16,21 @@ The Connector is structured in the following sub-modules:
 * `dcng-web-api` - contains the web integration of the core components (REST APIs), but only as a solution to be integrated (library) and not self-contained. This may be used to provide alternative implementations in another web application. Compared to `dcng-core` it offers an HTTP API.
 * `dcng-webapp-phase4-it1-im` - is a standalone **demo** web application (WAR) to be deployed in a Java JEE application server like Tomcat or Jetty, based on the `dcng-web-api` and `dcng-phase4` projects. It may also serve as the demo for Docker images. This is the specific solution for Iteration 1 for the intermediation pattern (IM) using the phase4 AS4 Gateway.
 
+### Maven coordinates
+
+Please use the following Maven coordinates to include the Connector in your application, replacing `x.y.z` with the real version:
+
+```xml
+  <dependencies>
+      ...
+    <dependency>
+      <groupId>com.helger.dcng</groupId>
+      <artifactId>dcng-web-api</artifactId>
+      <version>x.y.z</version>
+    </dependency>
+  </dependencies>  
+```
+
 ## Dependencies
 
 This lists the major dependencies for the Connector specific dependent libraries.
