@@ -1,0 +1,1 @@
+The content of this repository is dually licensed under the [Apache 2](http://www.apache.org/licenses/LICENSE-2.0) license and the [EUPL 1.2](https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12).
