@@ -1,5 +1,3 @@
-# Developing the Connector
-
 ## Prerequisites
 
 * Java 1.8 or higher

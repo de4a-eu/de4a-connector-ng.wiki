@@ -1,5 +1,3 @@
-# Releases
-
 * v0.2.1 - work in progress
     * Start the Wiki
 * v0.2.0 - 2021-11-04

@@ -1,4 +1,4 @@
-# Running the Connector
+## Running the Connector
 
 To be described
 
