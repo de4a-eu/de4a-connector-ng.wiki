@@ -23,6 +23,14 @@ This section covers configuration items that affects all areas except the AS4 ga
 * **`de4a.tracker.url`** (string) - the URL where the tracker is collecting data elements
 * **`de4a.tracker.topic`** (string) - the tracker topic (left pane).
 
+* **`de4a.me.implementation`** (string) - the AS4 Gateway to use. Must be set. Currently supported values are:
+    * **`phase4`** for using [phase4](https://github.com/phax/phase4) - requires the subproject `dcng-phase4` on the class path
+    * **`holodeck`** for using [Holodeck](http://holodeck-b2b.org/) - requires the subproject `dcng-holodeck` on the class path
+* **`de4a.me.incoming.url`** (string) - the external URL to which incoming, validated documents, received via AS4, should be forwarded to.
+
+* **`de4a.webapp.status.enabled`** (boolean) - `true` if the `/status` API is enabled and may return details, `false` if not. Defaults to `true`.
+* **`de4a.webapp.data.path`** (string) - The storage path for file etc. inside the Connector.
+
 * **`de4a.smp.http.useglobalsettings`** (boolean) - `true` to use the global configuration items or `false` to use the custom ones from "smp client configuration". Defaults to `true`.
 * **`de4a.smp.usedns`** (boolean) - use the SML system to dynamically discover partner systems? This should only be `false` for testing purposes. In production this should always be `true`.
 * **`de4a.smp.static.endpointurl`** (string) - the absolute URL of the AS4 endpoint URL. This is only evaluated if `de4a.smp.usedns` is `false`. **Caution:** if this is used, dynamic discovery is disabled and all messages are send to the same AS4 gateway
