@@ -4,11 +4,48 @@ The configuration handling is based on ph-config. See https://github.com/phax/ph
 
 ## General
 
-TODO
+This section covers configuration items that affects all areas except the AS4 gateways.
+
+* **`global.debug`** (boolean) - enable development debug functionality
+* **`global.production`** (boolean) - enable production mode (performance optimizations, less checks)
+* **`global.instancename`** (string) - this is only used as the log prefix if the tracker is used
+
+* **`http.proxy.enabled`** (boolean) - is an HTTP proxy needed? Defaults to `false`.
+* **`http.proxy.address`** (string) - the URL of the proxy server (including the scheme) (e.g. `http://proxy.local`)
+* **`http.proxy.port`** (int) - the port to access the HTTP proxy server (e.g. `8080`)
+* **`http.proxy.non-proxy`** (string) - a list of hosts that should not be proxied. Use the pipe character as the separator for multiple entries (as in `localhost|127.0.0.1`).
+* **`http.tls.trustall`** (boolean) - use this to disable the hostname and trusted certificate check for SSL/TLS connections. Defaults to `false`.
+* **`http.connection-timeout`** (int) - the HTTP connection timeout in milliseconds
+* **`http.read-timeout`** (int) - the HTTP read/socket timeout in milliseconds
+
+* **`de4a.tracker.enabled`** (boolean) - enable or disable the remote tracker. Defaults to `false`.
+* **`de4a.tracker.viahttp`** (boolean) - `true` if the tracker should use http for transmission, `false` if it should use TCP. The default is TCP (aka `false`). When using an HTTP proxy, this should be set to `true`, as most HTTP proxies don't let plain TCP traffic through.
+* **`de4a.tracker.url`** (string) - the URL where the tracker is collecting data elements
+* **`de4a.tracker.topic`** (string) - the tracker topic (left pane).
+
 
 ## phase4 specific
 
-TODO
+This section contains the configuration items specific to the usage of the phase4 AS$ Gateway.
+They are evaluated only by the `dcng-phase4` subproject.
+The HTTP connection parameters are taken from the general configuration (the `http.*` items - see above).
+
+* **`phase4.datapath`** (string) - The base path where phase4 should store data to. This property is only used if `de4a.webapp.data.path` is not used (which only has effect in `dcng-webapp-*`).
+* **`phase4.debug.http`** (boolean) - `true` if AS4 HTTP debugging should be enabled. Recommended to be `false`. Switch the debug level of the used SLF4J Logger to "debug" for a more verbose output. This configuration item is only evaluated once on startup.
+* **`phase4.debug.incoming`** (boolean) - `true` to debug log certain details of incoming AS4 messages. This configuration item is evaluated for each incoming message.
+* **`phase4.dump.incoming.path`** (string) - The absolute path on disk where incoming messages should be dumped to. If the value of this property is `null` or an empty String no dumping happens. This configuration item only evaluated once on startup.
+* **`phase4.dump.outgoing.path`** (string) - The absolute path on disk where outgoing messages should be dumped to. If the value of this property is `null` or an empty String no dumping happens. This configuration item only evaluated once on startup.
+* **`phase4.send.fromparty.id`** (string) - The `From/PartyId` value for receiving party id. This value must be set and should be the CN part of the sender's X.509 AS4 certificate.
+* **`phase4.send.fromparty.id.type`** (string) - The `From/PartyId/@type` for sending party id. Defaults to `ignore-me` because it must be set but we don't care.
+* **`phase4.send.toparty.id.type`** (string) - The `To/PartyId/@type` for receiving party id. Defaults to `ignore-me`because it must be set but we don't care.
+* **`phase4.keystore.type`** (string) - the type of the keystore (either `JKS`, `PKCS12` or `BCFKS` - case insensitive) - defaults to `JKS`.
+* **`phase4.keystore.path`** (string) - the path to the keystore (can be classpath relative or an absolute file)
+* **`phase4.keystore.password`** (string) - the password to access the keystore 
+* **`phase4.keystore.key-alias`** (string) - the alias of the key in the keystore (may be case sensitive)
+* **`phase4.keystore.key-password`** (string) - the password to access the key in the keystore
+* **`phase4.truststore.type`** (string) - the type of the truststore (either `JKS`, `PKCS12` or `BCFKS` - case insensitive) - defaults to `JKS`.
+* **`phase4.truststore.path`** (string) - the path to the truststore (can be classpath relative or an absolute file)
+* **`phase4.truststore.password`** (string) - the password to access the truststore 
 
 ## Holodeck specific
 
