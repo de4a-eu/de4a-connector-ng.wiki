@@ -37,3 +37,7 @@ This lists the major dependencies for the Connector specific dependent libraries
 * [phax/ph-regrep](https://github.com/phax/ph-regrep) is used to create the RegRep representation
 * [phax/phase4](https://github.com/phax/phase4) is used as the built-in AS4 gateway for sending and receiving messages, based on the [CEF AS4](https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/eDelivery+AS4+-+1.15) profile
 * [de4a-wp5/de4a-commons](https://github.com/de4a-wp5/de4a-commons) is used for the data model and the Kafka integration
+
+## Security
+
+A SonarQube report can be found at https://sonarcloud.io/summary/overall?id=com.helger.dcng%3Adcng-parent-pom
