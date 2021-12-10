@@ -1,4 +1,6 @@
-* v0.2.1 - work in progress
+* v0.2.2 - work in progress
+* v0.2.1 - 2021-12-10
+    * Updated to Log4J 2.15.0 because of https://www.lunasec.io/docs/blog/log4j-zero-day/
     * Start the Wiki
 * v0.2.0 - 2021-11-04
     * Changed the Maven group ID to `com.helger.dcng`
