@@ -1,4 +1,6 @@
-* v0.2.2 - work in progress
+* v0.2.3 - work in progress
+* v0.2.2 - 2021-12-15
+    * Updated to Log4J 2.16.0 because of https://www.lunasec.io/docs/blog/log4j-zero-day-update-on-cve-2021-45046/
 * v0.2.1 - 2021-12-10
     * Updated to Log4J 2.15.0 because of https://www.lunasec.io/docs/blog/log4j-zero-day/
     * Start the Wiki
