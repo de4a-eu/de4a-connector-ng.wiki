@@ -18,8 +18,10 @@ This section covers configuration items that affects all areas except the AS4 ga
 
 * **`de4a.tracker.enabled`** (boolean) - enable or disable the remote tracker. Defaults to `false`.
 * **`de4a.tracker.viahttp`** (boolean) - `true` if the tracker should use http for transmission, `false` if it should use TCP. The default is TCP (aka `false`). When using an HTTP proxy, this should be set to `true`, as most HTTP proxies don't let plain TCP traffic through.
-* **`de4a.tracker.url`** (string) - the URL where the tracker is collecting data elements
-* **`de4a.tracker.topic`** (string) - the tracker topic (left pane).
+* **`de4a.tracker.url`** (string) (deprecated since 0.2.3) - the URL where the tracker is collecting data elements
+* **`de4a.tracker.url.tcp`** (string) (since 0.2.3) - the TCP URL where the tracker is collecting data elements
+* **`de4a.tracker.url.http`** (string) (since 0.2.3) - the HTTP/HTTPS URL where the tracker is collecting data elements
+* **`de4a.tracker.topic`** (string) - the tracker topic (left pane)
 
 * **`de4a.me.implementation`** (string) - the AS4 Gateway to use. Must be set. Currently supported values are:
     * **`phase4`** for using [phase4](https://github.com/phax/phase4) - requires the subproject `dcng-phase4` on the class path

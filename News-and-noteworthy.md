@@ -1,4 +1,7 @@
 * v0.2.3 - work in progress
+    * The property `de4a.tracker.viahttp` is now correctly interpreted
+    * The property `de4a.tracker.url` was split into `de4a.tracker.url.tcp` and `de4a.tracker.url.http`
+    * The version number property is now correctly set in the binary version
 * v0.2.2 - 2021-12-15
     * Updated to Log4J 2.16.0 because of https://www.lunasec.io/docs/blog/log4j-zero-day-update-on-cve-2021-45046/
 * v0.2.1 - 2021-12-10
