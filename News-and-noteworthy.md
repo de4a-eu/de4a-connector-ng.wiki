@@ -1,6 +1,7 @@
-* v0.2.4 - work in progress
+* v0.2.4 - 2022-05-09
     * Added support for querying the IAL
     * Added new property `de4a.ial.url` to configure the IAL query base URL
+    * Updated to phase 1.3.8
 * v0.2.3 - 2022-05-05
     * The property `de4a.tracker.viahttp` is now correctly interpreted
     * The property `de4a.tracker.url` was split into `de4a.tracker.url.tcp` and `de4a.tracker.url.http`
