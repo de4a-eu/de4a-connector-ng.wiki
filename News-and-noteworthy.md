@@ -1,3 +1,8 @@
+* v0.2.5 - 2022-05-13
+    * Added support for Iteration 2 RegRep handling
+    * Renamed class `ApiPostSend` to `ApiPostSendIt1` and added class `ApiPostSendIt2`
+    * Renamed class `ApiPostLookupAndSend` to `ApiPostLookupAndSendIt1` and added class `ApiPostLookupAndSendIt2`
+    * Extracted the class `LookupAndSendingResult` for a more decent processing
 * v0.2.4 - 2022-05-09
     * Added support for querying the IAL
     * Added new property `de4a.ial.url` to configure the IAL query base URL
