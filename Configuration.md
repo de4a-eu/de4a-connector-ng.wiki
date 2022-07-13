@@ -35,6 +35,7 @@ This section covers configuration items that affects all areas except the AS4 ga
 
 * **`de4a.smp.http.useglobalsettings`** (boolean) - `true` to use the global configuration items or `false` to use the custom ones from "smp client configuration". Defaults to `true`.
 * **`de4a.smp.usedns`** (boolean) - use the SML system to dynamically discover partner systems? This should only be `false` for testing purposes. In production this should always be `true`.
+* **`de4a.smp.tls.trustall`** (boolean) (since 0.2.5) - use this to disable the hostname and trusted certificate check for SMP client SSL/TLS connections. This overwrites the global `http.tls.trustall`. Defaults to `false`.
 * **`de4a.smp.static.endpointurl`** (string) - the absolute URL of the AS4 endpoint URL. This is only evaluated if `de4a.smp.usedns` is `false`. **Caution:** if this is used, dynamic discovery is disabled and all messages are send to the same AS4 gateway
 * **`de4a.smp.static.certificate`** (string) - the PEM encoded X509 certificate of the AS4 gateway. This is only evaluated if `de4a.smp.usedns` is `false`. **Caution:** if this is used, dynamic discovery is disabled and all messages are send to the same AS4 gateway
 * **`de4a.smp.static.smpurl`** (string) - the absolute URL of the SMP to use. This is only evaluated if `de4a.smp.usedns` is `false`. **Caution:** if this is used, dynamic discovery is partially disabled and all participants are queried from the same SMP

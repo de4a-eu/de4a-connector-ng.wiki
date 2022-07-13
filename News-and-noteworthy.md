@@ -1,3 +1,5 @@
+* v0.2.6 - work in progress
+    * Added new configuration item `de4a.smp.tls.trustall`
 * v0.2.5 - 2022-05-13
     * Added support for Iteration 2 RegRep handling
     * Renamed class `ApiPostSend` to `ApiPostSendIt1` and added class `ApiPostSendIt2`
