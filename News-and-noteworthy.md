@@ -1,4 +1,4 @@
-* v0.2.6 - work in progress
+* v0.2.6 - 2022-07-14
     * Added new configuration item `de4a.smp.tls.trustall`
 * v0.2.5 - 2022-05-13
     * Added support for Iteration 2 RegRep handling
