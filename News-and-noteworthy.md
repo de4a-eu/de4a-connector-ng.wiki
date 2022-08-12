@@ -1,3 +1,6 @@
+* v0.2.7 - 2022-08-12
+    * Updated to de4a-commons 0.2.12
+    * Updated to IAL 0.1.6 API
 * v0.2.6 - 2022-07-14
     * Added new configuration item `de4a.smp.tls.trustall`
 * v0.2.5 - 2022-05-13
