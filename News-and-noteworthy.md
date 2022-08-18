@@ -1,3 +1,5 @@
+* v0.2.9 - 2022-08-18
+    * Improved resilience of IAL remote querying
 * v0.2.8 - 2022-08-18
     * Updated to Apache Http Client v5.x
     * Updated to de4a-commons 0.2.13
