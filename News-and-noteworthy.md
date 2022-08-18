@@ -1,3 +1,6 @@
+* v0.2.8 - work in progress
+    * Updated to Apache Http Client v5.x
+    * Updated to de4a-commons 0.2.13
 * v0.2.7 - 2022-08-12
     * Updated to de4a-commons 0.2.12
     * Updated to IAL 0.1.6 API
