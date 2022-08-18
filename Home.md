@@ -1,6 +1,6 @@
 Welcome to the DE4A Connector NG Wiki!
 
-This Wiki should provide you with all the information you need to build, run and operate the **DE4A Connector NG** which is an implementation on toop of the TOOP Connector.
+This Wiki should provide you with all the information you need to build, run and operate the **DE4A Connector NG** which is an implementation on top of the TOOP Connector.
 
 It includes [phase4](https://github.com/phax/phase4) as the AS4 gateway for sending and receiving messages but also supports Holodeck as an external AS4 Gateway (using the TOOP setup).
 
