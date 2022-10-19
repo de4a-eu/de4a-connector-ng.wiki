@@ -1,3 +1,7 @@
+* v0.2.10 - work in progress
+    * Added a new truststore version "v4" using the CommisSign2 PKI from
+        * Filename `de4a-truststore-as4-v4-pw-de4a.jks` from https://github.com/de4a-wp5/de4a-commons/tree/main/certificates/as4/CommisSign2
+        * Filename `de4a-truststore-smp-v4-pw-de4a.jks` from https://github.com/de4a-wp5/de4a-commons/tree/main/certificates/smp/CommisSign2
 * v0.2.9 - 2022-08-18
     * Improved resilience of IAL remote querying
 * v0.2.8 - 2022-08-18
