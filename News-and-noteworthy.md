@@ -1,3 +1,7 @@
+* v0.2.12 - 2023-01-10
+    * Updated to phase4 1.4.2
+    * Fixed the value of `DcngIdentifierFactory.DOCTYPE_SCHEME_CANONICAL_EVENT_CATALOGUE` (`Type` was missing)
+    * Dropped the old v3 trust stores
 * v0.2.11 - 2022-11-22
     * Updated to phase4 1.4.1
     * Updated to BouncyCastle 1.72
