@@ -11,6 +11,8 @@ This section covers configuration items that affects all areas except the AS4 ga
 * **`http.proxy.enabled`** (boolean) - is an HTTP proxy needed? Defaults to `false`.
 * **`http.proxy.address`** (string) - the URL of the proxy server (including the scheme) (e.g. `http://proxy.local`)
 * **`http.proxy.port`** (int) - the port to access the HTTP proxy server (e.g. `8080`)
+* **`http.proxy.username`** (string) (since 0.2.13) - the optional proxy user name
+* **`http.proxy.password`** (string) (since 0.2.13) - the optional proxy password
 * **`http.proxy.non-proxy`** (string) - a list of hosts that should not be proxied. Use the pipe character as the separator for multiple entries (as in `localhost|127.0.0.1`).
 * **`http.tls.trustall`** (boolean) - use this to disable the hostname and trusted certificate check for SSL/TLS connections. Defaults to `false`.
 * **`http.connection-timeout`** (int) - the HTTP connection timeout in milliseconds

@@ -1,3 +1,5 @@
+* v0.2.12 - 2023-01-11
+    * Added support for Proxy username and password (new configuration items `http.proxy.username` and `http.proxy.password`)
 * v0.2.12 - 2023-01-10
     * Updated to phase4 1.4.2
     * Fixed the value of `DcngIdentifierFactory.DOCTYPE_SCHEME_CANONICAL_EVENT_CATALOGUE` (`Type` was missing)
