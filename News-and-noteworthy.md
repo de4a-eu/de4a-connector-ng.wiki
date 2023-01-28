@@ -1,5 +1,8 @@
-* v0.2.12 - 2023-01-11
+* v0.2.14 - work in progress
+    * Removed support for Iteration 1 code
+* v0.2.13 - 2023-01-11
     * Added support for Proxy username and password (new configuration items `http.proxy.username` and `http.proxy.password`)
+    * Using the v4 trust stores by default
 * v0.2.12 - 2023-01-10
     * Updated to phase4 1.4.2
     * Fixed the value of `DcngIdentifierFactory.DOCTYPE_SCHEME_CANONICAL_EVENT_CATALOGUE` (`Type` was missing)
