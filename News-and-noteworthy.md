@@ -1,3 +1,5 @@
+* v0.2.15 - 2023-04-07
+    * Updated the license information to the final final version
 * v0.2.14 - 2023-04-07
     * Removed support for Iteration 1 code
     * Updated the license information to the final version
