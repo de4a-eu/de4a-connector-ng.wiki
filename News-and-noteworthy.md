@@ -1,5 +1,6 @@
-* v0.2.14 - work in progress
+* v0.2.14 - 2023-04-07
     * Removed support for Iteration 1 code
+    * Updated the license information to the final version
 * v0.2.13 - 2023-01-11
     * Added support for Proxy username and password (new configuration items `http.proxy.username` and `http.proxy.password`)
     * Using the v4 trust stores by default
